@@ -1,0 +1,19 @@
+[project]
+name = "poetry-mongodb-crud-agent"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "muhammadzuhaibdev",email = "hafizzuhaibazaad457@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pymongo (>=4.20.2,<5.0.0)",
+    "python-dotenv (>=1.2.4,<2.0.0)",
+    "openai-agents (>=0.26.2,<0.27.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
